@@ -13,8 +13,8 @@ os.makedirs("uploads", exist_ok=True)
 app.mount("/uploads", StaticFiles(directory="uploads"), name="uploads")
 
 # --- CONEXIÓN A SUPABASE ---
-SUPABASE_URL = "https://uknomspqtfmpzpxjxlqs.supabase.co" 
-SUPABASE_KEY = "sb_publishable_OVIXSpHSMLOlykM-r-GPDg_4onlzMF3"
+SUPABASE_URL = "https://uknomspqtfmpzpzjxqls.supabase.co" 
+SUPABASE_KEY = "sb_publishable_OVIXSpHSML0lyKM-r-GPDg_4onlzMF3"
 supabase: Client = create_client(SUPABASE_URL, SUPABASE_KEY)
 supabase_activo = True
 
